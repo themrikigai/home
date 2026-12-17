@@ -28,3 +28,9 @@
 
 /* v1.7: genuine gilt titles integrated in artwork; invisible accessible links. */
 .site-header .royal-shelf .book{clip-path:var(--shape);background:transparent!important;cursor:pointer}.site-header .royal-shelf .book:hover{background:#ffe8af0a!important}.site-header .royal-shelf .book:focus-visible{background:#ffe8af22!important;outline:none;box-shadow:inset 0 0 0 3px #fff8ea}.site-header .royal-shelf .book[aria-current=page]{text-decoration:none}.site-header .royal-shelf .book strong{display:none}
+
+/* v1.8 article archive */
+.entry-category{font-size:.75rem;margin-top:.45rem;color:var(--ivory,#FFF8EA);opacity:.8;line-height:1.5}.reading p{white-space:pre-line;overflow-wrap:anywhere}.story[hidden]{display:none!important}
+
+/* v2.0: text-first personal essays; scoped to article pages. */
+.article-hero{text-align:center;padding-bottom:30px}.article-hero .lede{margin-inline:auto}.article-hero h1{font-size:clamp(34px,5vw,60px);letter-spacing:-.7px;overflow-wrap:break-word}.article-hero:after{content:'❦';display:block;color:var(--gold);font-size:26px;margin-top:22px}.article-reading{max-width:820px;line-height:1.85;overflow-wrap:break-word}.article-reading p{margin:0 0 1.25em;white-space:pre-line;overflow-wrap:break-word}.article-reading h2,.article-reading h3{font-size:clamp(24px,3.5vw,28px);font-weight:600;line-height:1.3;letter-spacing:0;color:var(--green);margin:32px 0 14px}.article-reading blockquote{font-size:1.08em;line-height:1.65;border-left:2px solid var(--brass);padding-left:20px;margin:24px 0}.article-reading>.read{display:block;margin-top:32px;padding-top:20px;border-top:1px solid var(--brass)}.entry-reading-time{display:block;font-size:13px;color:var(--ivory);opacity:.85;margin-bottom:12px}.entry-meta .eyebrow{margin-bottom:5px}@media(max-width:520px){.article-reading{padding:24px 20px;font-size:18px;line-height:1.8}.article-hero{padding-top:32px}.article-reading h2,.article-reading h3{margin-top:30px}}

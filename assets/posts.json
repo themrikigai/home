@@ -1,112 +1,392 @@
 [
   {
-    "title": "Like a Wildfire",
-    "excerpt": "It has literally been a while since the last time I wrote an article. It has been months that I’ve lost the interest to scribble down my...",
+    "title": "LIKE A WILDFIRE",
+    "excerpt": "It has literally been a while since the last time I wrote an article. It has been months that I’ve lost the interest to scribble down my train of thoughts to share others. I…",
     "author": "Mr. Ikigai",
     "date": "Apr 20, 2020",
-    "reading": "5 min read",
-    "url": "https://mrikigai87.wixsite.com/mrikigai/single-post/like-a-wildfire",
+    "dateISO": "2020-04-20",
+    "reading": "6 min read",
     "slug": "like-a-wildfire",
-    "category": "Life"
+    "category": "Faith; Personal"
   },
   {
-    "title": "Denying Christmas",
-    "excerpt": "It’s a shame that many people, groups, and organisations try to “delete” Christmas from the yuletide season by trying to be subtle about...",
+    "title": "DENYING CHRISTMAS",
+    "excerpt": "It’s a shame that many people, groups, and organisations try to “delete” Christmas from the yuletide season by trying to be subtle about it and instead use “holiday” to…",
     "author": "Mr. Ikigai",
     "date": "Oct 28, 2019",
-    "reading": "2 min read",
-    "url": "https://mrikigai87.wixsite.com/mrikigai/single-post/denying-christmas",
+    "dateISO": "2019-10-28",
+    "reading": "3 min read",
     "slug": "denying-christmas",
-    "category": "Life"
+    "category": "Faith; Personal"
   },
   {
-    "title": "Coffee and Me",
-    "excerpt": "I, too, wonder what relationship do I have with coffee. I don’t exactly recall when I started drinking this bitter-taste ‘adult’ beverage...",
+    "title": "Coffee & Me",
+    "excerpt": "My usual coffee in my favourite designer mug.",
     "author": "Mr. Ikigai",
     "date": "Oct 20, 2019",
-    "reading": "4 min read",
-    "url": "https://mrikigai87.wixsite.com/mrikigai/single-post/coffee-and-me",
+    "dateISO": "2019-10-20",
+    "reading": "5 min read",
     "slug": "coffee-and-me",
-    "category": "Life"
+    "category": "Personal"
   },
   {
-    "title": "Gifts Wrap in Pains",
-    "excerpt": "Irony as figure of speech is often use to make the readers think for themselves. Plus it adds that drama, mystery and depth that most...",
+    "title": "Gifts Wrap in Pain",
+    "excerpt": "“Someone I loved once gave me a box full of darkness. It took me years to understand that this too, was a gift.” ― Mary Oliver (1935-2019)",
     "author": "Mr. Ikigai",
     "date": "Oct 14, 2019",
-    "reading": "4 min read",
-    "url": "https://mrikigai87.wixsite.com/mrikigai/single-post/gifts-wrap-in-pains",
+    "dateISO": "2019-10-14",
+    "reading": "5 min read",
     "slug": "gifts-wrap-in-pains",
-    "category": "Life"
-  },
-  {
-    "title": "Confessions of a Job Hopper",
-    "excerpt": "\"If you don’t like where you are, MOVE. You are not a tree.\" - Jim Rohn, late American entrepreneur, author, and motivational speaker...",
-    "author": "Mr. Ikigai",
-    "date": "Sep 16, 2019",
-    "reading": "7 min read",
-    "url": "https://mrikigai87.wixsite.com/mrikigai/single-post/confessions-of-a-job-hopper",
-    "slug": "confessions-of-a-job-hopper",
-    "category": "Life"
+    "category": "Faith"
   },
   {
     "title": "Thank You, Next",
-    "excerpt": "WARNING: This article has no content nor particular aim. It is just an expression of what I have in mind at the moment. Staring blank to...",
+    "excerpt": "WARNING: This article has no content nor particular aim. It is just an expression of what I have in mind at the moment.",
     "author": "Mr. Ikigai",
     "date": "Jul 23, 2019",
-    "reading": "2 min read",
-    "url": "https://mrikigai87.wixsite.com/mrikigai/single-post/thank-you-next",
+    "dateISO": "2019-07-23",
+    "reading": "3 min read",
     "slug": "thank-you-next",
-    "category": "Life"
+    "category": "Personal"
   },
   {
-    "title": "God, Music & Me",
-    "excerpt": "",
-    "author": "",
-    "date": "Jun 25, 2018",
-    "reading": "",
-    "url": "https://mrikigai87.wixsite.com/mrikigai/single-post/2018/06/25/god-music-me",
-    "slug": "god-music-me",
-    "category": ""
-  },
-  {
-    "title": "Thirty-Hood",
-    "excerpt": "",
-    "author": "",
-    "date": "",
-    "reading": "",
-    "url": "https://mrikigai87.wixsite.com/mrikigai/single-post/thirty-hood",
+    "title": "Thirthy-hood",
+    "excerpt": "Never have I ever thought that I would be so shy to tell people about my current age, lately, I have been so inconsistent about it. Sometimes I am 30, other times I am 29,…",
+    "author": "Mr. Ikigai",
+    "date": "May 2, 2019",
+    "dateISO": "2019-05-02",
+    "reading": "8 min read",
     "slug": "thirty-hood",
-    "category": ""
+    "category": "Personal"
   },
   {
     "title": "Lost Stars",
-    "excerpt": "",
-    "author": "",
-    "date": "",
-    "reading": "",
-    "url": "https://mrikigai87.wixsite.com/mrikigai/single-post/lost-stars",
+    "excerpt": "In one of my solitary days, I recalled one of Adam Levine’s popular song: Lost Stars. As I contemplated on the lyrics, the stories of the song talked to me as if it tells my…",
+    "author": "Mr. Ikigai",
+    "date": "Feb 13, 2019",
+    "dateISO": "2019-02-13",
+    "reading": "4 min read",
     "slug": "lost-stars",
-    "category": ""
+    "category": "Personal"
   },
   {
-    "title": "Such a Thing",
-    "excerpt": "",
-    "author": "",
-    "date": "",
-    "reading": "",
-    "url": "https://mrikigai87.wixsite.com/mrikigai/single-post/such-a-thing",
+    "title": "Such A Thing",
+    "excerpt": "For so long of time, I’ve always believe that there is no such a thing as ‘Accident’ in this world and time we live in. Some things may have happen unexpectedly but it is…",
+    "author": "Mr. Ikigai",
+    "date": "Jan 13, 2019",
+    "dateISO": "2019-01-13",
+    "reading": "3 min read",
     "slug": "such-a-thing",
-    "category": ""
+    "category": "Faith; Personal"
   },
   {
     "title": "The Waves",
-    "excerpt": "",
-    "author": "",
-    "date": "",
-    "reading": "",
-    "url": "https://mrikigai87.wixsite.com/mrikigai/single-post/the-waves",
+    "excerpt": "\"The waves: sometimes it is calm, other times it is raging.\"",
+    "author": "Mr. Ikigai",
+    "date": "Jan 6, 2019",
+    "dateISO": "2019-01-06",
+    "reading": "5 min read",
     "slug": "the-waves",
-    "category": ""
+    "category": "Faith; Personal"
+  },
+  {
+    "title": "2019: My Fulfilment Year",
+    "excerpt": "Just about a few more minutes and another year, another chapter is about to unfold in all our lives. It is but overwhelming to see seasons to keep changing. I am bedazzled at…",
+    "author": "Mr. Ikigai",
+    "date": "Jan 1, 2019",
+    "dateISO": "2019-01-01",
+    "reading": "5 min read",
+    "slug": "2019-my-fulfilment-year",
+    "category": "Faith; Personal"
+  },
+  {
+    "title": "2018: What A Year It Was",
+    "excerpt": "It has been quite a while since the last time I posted something on this blog and alas another year is over. My fingers are almost forgetting how to press the keys on my…",
+    "author": "Mr. Ikigai",
+    "date": "Dec 27, 2018",
+    "dateISO": "2018-12-27",
+    "reading": "8 min read",
+    "slug": "2018-what-a-year-it-was",
+    "category": "Faith; Personal"
+  },
+  {
+    "title": "Thorn In The Flesh",
+    "excerpt": "“...I pleaded with the Lord to take it away from me.” - 2 Corinthians 12:8",
+    "author": "Mr. Ikigai",
+    "date": "Jul 24, 2018",
+    "dateISO": "2018-07-24",
+    "reading": "4 min read",
+    "slug": "thorn-in-the-flesh",
+    "category": "Faith"
+  },
+  {
+    "title": "Why Are We Still Single",
+    "excerpt": "I’m sorry if I had to drag you into this. I am actually just referring to myself.",
+    "author": "Mr. Ikigai",
+    "date": "Jul 23, 2018",
+    "dateISO": "2018-07-23",
+    "reading": "6 min read",
+    "slug": "why-are-we-still-single",
+    "category": "Personal"
+  },
+  {
+    "title": "15,634 Strong",
+    "excerpt": "“15,634 steps” - This number pretty much summed up the number of steps I needed to take from the moment I decided to leave home and have a supposed short stroll around with…",
+    "author": "Mr. Ikigai",
+    "date": "Jun 4, 2018",
+    "dateISO": "2018-06-04",
+    "reading": "9 min read",
+    "slug": "15-634-strong",
+    "category": "Faith"
+  },
+  {
+    "title": "Book Review: Seek Him First",
+    "excerpt": "I was in great distress when I bought a copy of this book online for some $3.11. I was sitting on a bus when I came across the sample copy that I downloaded days before.…",
+    "author": "Mr. Ikigai",
+    "date": "Apr 9, 2018",
+    "dateISO": "2018-04-09",
+    "reading": "7 min read",
+    "slug": "book-review-seek-him-first",
+    "category": "Reviews"
+  },
+  {
+    "title": "Blindspot",
+    "excerpt": "Have you ever encountered in social media a simple fact about our eyes seeing our nose but the brain is ignoring it? According to my high-level research (lol), it is…",
+    "author": "Mr. Ikigai",
+    "date": "Apr 4, 2018",
+    "dateISO": "2018-04-04",
+    "reading": "4 min read",
+    "slug": "blindspot",
+    "category": "Personal"
+  },
+  {
+    "title": "No esta aqui",
+    "excerpt": "Happy Easter indeed! It’s a blessed day for the Lord has risen.",
+    "author": "Mr. Ikigai",
+    "date": "Apr 1, 2018",
+    "dateISO": "2018-04-01",
+    "reading": "3 min read",
+    "slug": "no-esta-aqui",
+    "category": "Faith"
+  },
+  {
+    "title": "Confront the truth",
+    "excerpt": "Today was a chance day off from work. My employer suddenly decided to give a rest day for all to take time for our faith as we observe Good Friday. I had no excuse whatsoever…",
+    "author": "Mr. Ikigai",
+    "date": "Mar 30, 2018",
+    "dateISO": "2018-03-30",
+    "reading": "3 min read",
+    "slug": "confront-the-truth",
+    "category": "Faith"
+  },
+  {
+    "title": "Carry your cross",
+    "excerpt": "\"Whoever wants to be my disciple must deny themselves and take up their cross daily and follow me.” - Luke 9:23",
+    "author": "Mr. Ikigai",
+    "date": "Mar 28, 2018",
+    "dateISO": "2018-03-28",
+    "reading": "3 min read",
+    "slug": "carry-your-cross",
+    "category": "Faith"
+  },
+  {
+    "title": "Limbo",
+    "excerpt": "Limbo - the realm of uncertainty. My current address.",
+    "author": "Mr. Ikigai",
+    "date": "Mar 27, 2018",
+    "dateISO": "2018-03-27",
+    "reading": "2 min read",
+    "slug": "limbo",
+    "category": "Faith"
+  },
+  {
+    "title": "Temet Nosce",
+    "excerpt": "Perhaps there’s no better way of knowing our maximum potential as a person other than putting us into “test”. Choosing a Christian living exposes us to many tests or more…",
+    "author": "Mr. Ikigai",
+    "date": "Mar 20, 2018",
+    "dateISO": "2018-03-20",
+    "reading": "3 min read",
+    "slug": "temet-nosce",
+    "category": "Faith"
+  },
+  {
+    "title": "Own it",
+    "excerpt": "Indeed, time flies so fast. We are close to finishing one out of four quarters of 2018. It is not so long ago that I have declared this year to be my #recoveryyear and true…",
+    "author": "Mr. Ikigai",
+    "date": "Mar 12, 2018",
+    "dateISO": "2018-03-12",
+    "reading": "4 min read",
+    "slug": "own-it",
+    "category": "Personal"
+  },
+  {
+    "title": "Read it",
+    "excerpt": "“You can never learn that Christ is all you need, until Christ is all you have.” - Corrie ten Boom",
+    "author": "Mr. Ikigai",
+    "date": "Mar 7, 2018",
+    "dateISO": "2018-03-07",
+    "reading": "4 min read",
+    "slug": "read-it",
+    "category": "Faith"
+  },
+  {
+    "title": "Victims & Victors",
+    "excerpt": "You love it don’t you? You love it playing the victim’s role. You subscribed with the idea that bad stuff will be defeated by good things in the end. This has been your way…",
+    "author": "Mr. Ikigai",
+    "date": "Mar 6, 2018",
+    "dateISO": "2018-03-06",
+    "reading": "3 min read",
+    "slug": "victims-and-victors",
+    "category": "Faith"
+  },
+  {
+    "title": "Porferia's Heart",
+    "excerpt": "Twenty-five (25) years. This is the longest that I’ve been in a relationship with someone. I couldn’t imagine life without her. She’s the one that I know I can always count…",
+    "author": "Mr. Ikigai",
+    "date": "Feb 11, 2018",
+    "dateISO": "2018-02-11",
+    "reading": "6 min read",
+    "slug": "porferia-s-heart",
+    "category": "Personal"
+  },
+  {
+    "title": "Book Review: Ikigai",
+    "excerpt": "“This moment exists only now and won’t come again” or “one time, one meeting” - is the very meaning of the Japanese idiomatic expression: ichi-go, ichi-e.",
+    "author": "Mr. Ikigai",
+    "date": "Feb 9, 2018",
+    "dateISO": "2018-02-09",
+    "reading": "3 min read",
+    "slug": "book-review-ikigai",
+    "category": "Reviews"
+  },
+  {
+    "title": "Ichi-go, Ichi-ie",
+    "excerpt": "“This moment exists only now and won’t come again” or “one time, one meeting” - is the very meaning of the Japanese idiomatic expression: ichi-go, ichi-e.",
+    "author": "Mr. Ikigai",
+    "date": "Feb 7, 2018",
+    "dateISO": "2018-02-07",
+    "reading": "3 min read",
+    "slug": "ichi-go-ichi-ie",
+    "category": "Faith"
+  },
+  {
+    "title": "Tears are weapons",
+    "excerpt": "Tears can serve both as our shield and destruction.",
+    "author": "Mr. Ikigai",
+    "date": "Feb 5, 2018",
+    "dateISO": "2018-02-05",
+    "reading": "3 min read",
+    "slug": "tears-are-weapons",
+    "category": "Personal"
+  },
+  {
+    "title": "Semicolon",
+    "excerpt": "“I just wanna die”",
+    "author": "Mr. Ikigai",
+    "date": "Jan 30, 2018",
+    "dateISO": "2018-01-30",
+    "reading": "5 min read",
+    "slug": "semicolon",
+    "category": "Personal"
+  },
+  {
+    "title": "In your hands",
+    "excerpt": "If you are a working person, you must have seen the phrase “make a difference”. It is almost everywhere making it a cliche these days. But have we tried to ask: Why is there…",
+    "author": "Mr. Ikigai",
+    "date": "Jan 27, 2018",
+    "dateISO": "2018-01-27",
+    "reading": "3 min read",
+    "slug": "in-your-hands",
+    "category": "Faith"
+  },
+  {
+    "title": "Life Skill: Decision-making",
+    "excerpt": "For each day, from the moment we open our eyes and our consciousness we are already making a decision. It is an auto function of the human brain as it was with the pumping of…",
+    "author": "Mr. Ikigai",
+    "date": "Jan 22, 2018",
+    "dateISO": "2018-01-22",
+    "reading": "6 min read",
+    "slug": "life-skill-decision-making",
+    "category": "Personal"
+  },
+  {
+    "title": "Borderless World",
+    "excerpt": "As I embark on a whole new journey of joining my family abroad the questions that I always have became even stronger: Why is there a need for a person to apply for permission…",
+    "author": "Mr. Ikigai",
+    "date": "Jan 21, 2018",
+    "dateISO": "2018-01-21",
+    "reading": "4 min read",
+    "slug": "borderless-world",
+    "category": "Personal"
+  },
+  {
+    "title": "WLC of Life",
+    "excerpt": "Speaking from my own experience, it is not very hard for anyone to get lost in so many things in life, even for someone who’s organisation skills is mega ultra compulsive. I…",
+    "author": "Mr. Ikigai",
+    "date": "Jan 17, 2018",
+    "dateISO": "2018-01-17",
+    "reading": "3 min read",
+    "slug": "wlc-of-life",
+    "category": "Personal"
+  },
+  {
+    "title": "People Like Us",
+    "excerpt": "Did it ever occur to you that you want to just pass this lifetime because it’s not making sense? Did the thought of wanting to give up everything you have for any way this…",
+    "author": "Mr. Ikigai",
+    "date": "Jan 15, 2018",
+    "dateISO": "2018-01-15",
+    "reading": "2 min read",
+    "slug": "people-like-us",
+    "category": "Personal"
+  },
+  {
+    "title": "Silence is another virtue",
+    "excerpt": "\"Silence is power!\"",
+    "author": "Mr. Ikigai",
+    "date": "Jan 15, 2018",
+    "dateISO": "2018-01-15",
+    "reading": "4 min read",
+    "slug": "silence-is-another-virtue",
+    "category": "Personal"
+  },
+  {
+    "title": "2018: My Recovery Year",
+    "excerpt": "Introspection is surely is another year ender for me. It helps me learn so much more about myself and know the what and where in my life. After a meticulous process of…",
+    "author": "Mr. Ikigai",
+    "date": "Jan 15, 2018",
+    "dateISO": "2018-01-15",
+    "reading": "5 min read",
+    "slug": "2018-my-recovery-year",
+    "category": "Personal"
+  },
+  {
+    "title": "A Flavor of Me",
+    "excerpt": "I just finished reading Our Daily Bread devotional about Restored Failures (for December 10, 2017) I subscribed myself into and realised that like the prisoners’ in the story…",
+    "author": "Mr. Ikigai",
+    "date": "Jan 15, 2018",
+    "dateISO": "2018-01-15",
+    "reading": "2 min read",
+    "slug": "a-flavor-of-me",
+    "category": "Personal"
+  },
+  {
+    "title": "Throwback: Writer's Block",
+    "excerpt": "Often, I would start my journal by saying I don't know what to say and would actually end up writing down quite a few things. I always needed a jump starter, may it be…",
+    "author": "Mr. Ikigai",
+    "date": "Jan 15, 2018",
+    "dateISO": "2018-01-15",
+    "reading": "3 min read",
+    "slug": "throwback-writer-s-block",
+    "category": "Faith"
+  },
+  {
+    "title": "2017: What A Year It Was",
+    "excerpt": "While reading some online articles, I came across one about how business-successful people are spending the long holidays at the end of the year. The article collated all of…",
+    "author": "Mr. Ikigai",
+    "date": "Jan 15, 2018",
+    "dateISO": "2018-01-15",
+    "reading": "16 min read",
+    "slug": "2017-what-a-year-it-was",
+    "category": "Personal"
   }
 ]
