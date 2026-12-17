@@ -56,3 +56,23 @@
 .journey-experience .journey-world{padding:60px 0}
 .journey-experience .journey-closing{padding:65px 0 80px}
 @media(max-width:760px){.journey-experience .journey-opening{padding:42px 0 44px}.journey-experience .journey-panorama img{aspect-ratio:auto;object-fit:contain}.journey-experience .journey-reflection,.journey-experience .journey-reflection.reverse{display:flex;flex-direction:column;align-items:stretch;gap:28px;padding:42px 0}.journey-experience .journey-reflection.reverse .journey-visual{order:0}.journey-experience .journey-reflection .journey-copy{order:1}.journey-experience .journey-interlude{padding:20px 0 42px}.journey-experience .journey-world,.journey-experience .journey-closing{padding:42px 0}}
+
+/* v2.4: generous, soft-edged photographic spreads; Journey only. */
+.journey-experience .journey-photo{border:0;box-shadow:none;padding:0;background:none;border-radius:clamp(12px,1.6vw,23px);overflow:hidden;max-width:none}
+.journey-experience .journey-photo img{display:block;width:100%;height:auto;border-radius:inherit;object-fit:cover}
+.journey-experience .journey-panorama{max-width:1130px;margin:38px auto 0}
+.journey-experience .journey-panorama img{aspect-ratio:16/9;object-position:center 52%}
+.journey-experience .journey-reflection,.journey-experience .journey-reflection.reverse{max-width:1130px;grid-template-columns:minmax(0,1fr) minmax(0,1fr);column-gap:clamp(32px,5vw,72px);row-gap:32px;padding:70px 0;border-top:0}
+.journey-experience .journey-reflection.reverse .journey-copy{grid-column:1;grid-row:1}
+.journey-experience .journey-reflection.reverse .journey-visual{grid-column:2;grid-row:1}
+.journey-experience .journey-visual{min-width:0}
+.journey-experience .journey-spread{grid-column:1/-1;display:grid;gap:clamp(12px,2vw,25px);align-items:center;margin:8px 0 0}
+.journey-experience .journey-triptych{grid-template-columns:1.15fr .8fr 1.15fr}
+.journey-experience .journey-triptych .journey-photo:nth-child(2){transform:translateY(16px)}
+.journey-experience .journey-diptych{grid-template-columns:1fr 1.15fr}
+.journey-experience .journey-diptych .journey-photo:first-child{margin-top:30px}
+.journey-experience .journey-duo{display:grid;grid-template-columns:1.25fr 1fr;gap:16px;align-items:center}
+.journey-experience .journey-duo .journey-offset{margin-top:36px}
+.journey-experience .journey-copy h2{max-width:520px}
+.journey-experience .journey-interlude{padding:34px 0 28px}
+@media(max-width:760px){.journey-experience .journey-reflection,.journey-experience .journey-reflection.reverse{display:flex;flex-direction:column;gap:26px;padding:36px 0}.journey-experience .journey-spread{order:2;width:100%;margin:0;gap:12px}.journey-experience .journey-triptych{grid-template-columns:1fr 1fr}.journey-experience .journey-triptych .journey-photo:first-child{grid-column:1/-1}.journey-experience .journey-triptych .journey-photo:nth-child(2){transform:none}.journey-experience .journey-diptych .journey-photo:first-child{margin-top:0}.journey-experience .journey-duo .journey-offset{margin-top:20px}.journey-experience .journey-panorama img{aspect-ratio:auto}.journey-experience .journey-photo{border-radius:13px}}
